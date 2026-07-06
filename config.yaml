@@ -1,0 +1,11 @@
+provider:
+  endpoint: "https://openrouter.ai/api/v1/chat/completions"
+  model: "google/gemini-3.1-flash-lite-preview"
+  temperature: 0
+  timeout_seconds: 60
+  max_retries: 2
+  prompt_version: "v1"
+
+rules:
+  workbook_path: "rules_overview.xlsx"
+  include_omitted_in_prompt: false
